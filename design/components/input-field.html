@@ -1,0 +1,86 @@
+<!-- Component: Input Field (Forms) -->
+
+<!-- Variant: Text -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- COMPONENT: input-field-text -->
+      <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-xs">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Judul Paket Wisata</span>
+        <input
+          type="text"
+          placeholder="Contoh: Jelajah Kuliner Nusantara"
+          aria-describedby="input-field-text-1-hint"
+          class="w-full min-h-[44px] px-md py-sm rounded-input bg-surface border border-outline-strong text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-accent focus:outline-none text-body-md"
+        >
+        <span id="input-field-text-1-hint" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Maksimal 120 karakter untuk tampilan kartu yang rapi.</span>
+      </label>
+
+      <!-- COMPONENT: input-field-error -->
+      <label data-component-id="input-field-error" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-xs">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Harga Paket (Rp)</span>
+        <input
+          type="text"
+          value="abc"
+          aria-invalid="true"
+          aria-describedby="input-field-error-msg"
+          class="w-full min-h-[44px] px-md py-sm rounded-input bg-surface border border-error text-on-surface focus:border-error focus:ring-2 focus:ring-error focus:outline-none text-body-md"
+        >
+        <span id="input-field-error-msg" role="alert" data-design-text-token="body-md" class="font-body text-body-md text-error">Harga harus berupa angka yang valid.</span>
+      </label>
+    </div>
+
+<!-- Variant: With Icon -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- COMPONENT: input-field-icon -->
+      <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-xs">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Email Resmi</span>
+        <div class="relative flex items-center">
+          <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-md pointer-events-none">mail</span>
+          <input
+            type="email"
+            placeholder="admin@poltekpar-nusantara.ac.id"
+            inputmode="email"
+            class="w-full min-h-[44px] pl-2xl pr-md py-sm rounded-input bg-surface border border-outline-strong text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-accent focus:outline-none text-body-md"
+          >
+        </div>
+        <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Gunakan akun email yang terdaftar oleh administrator.</span>
+      </label>
+
+      <!-- COMPONENT: input-field-disabled -->
+      <label data-component-id="input-field-disabled" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-xs">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant">Slug Otomatis (Nonaktif)</span>
+        <input
+          type="text"
+          value="menelusuri-warisan-budaya-kota-tua"
+          disabled
+          class="w-full min-h-[44px] px-md py-sm rounded-input bg-surface-subtle border border-outline text-on-surface-variant cursor-not-allowed text-body-md"
+        >
+      </label>
+    </div>
+
+<!-- Variant: Select, Toggle &amp; Chip -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
+      <!-- COMPONENT: input-select -->
+      <label data-component-id="input-select" data-component-type="input-field" data-component-variant="select" class="flex flex-col gap-xs">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Kategori Paket</span>
+        <select class="w-full min-h-[44px] px-md py-sm rounded-input bg-surface border border-outline-strong text-on-surface focus:border-primary focus:ring-2 focus:ring-accent focus:outline-none text-body-md">
+          <option>Kuliner</option>
+          <option>Budaya &amp; Heritage</option>
+          <option>Ekowisata</option>
+          <option>Perhotelan</option>
+        </select>
+      </label>
+
+      <!-- COMPONENT: chip-filter-group -->
+      <div data-component-id="chip-filter-group" data-component-type="chip" data-component-variant="filter" class="flex flex-col gap-xs">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Chip Filter Katalog</span>
+        <div class="flex flex-wrap gap-sm">
+          <button type="button" aria-pressed="true" class="min-h-[44px] px-md rounded-full bg-primary text-on-primary font-label text-label-sm inline-flex items-center gap-xs">
+            <span>Budaya &amp; Heritage</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">close</span>
+          </button>
+          <button type="button" aria-pressed="false" class="min-h-[44px] px-md rounded-full bg-surface border border-outline text-on-surface hover:border-primary font-label text-label-sm inline-flex items-center">
+            <span>Ekowisata</span>
+          </button>
+        </div>
+      </div>
+    </div>

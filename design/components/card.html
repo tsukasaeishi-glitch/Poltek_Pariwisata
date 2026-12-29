@@ -1,0 +1,85 @@
+<!-- Component: Card (Containment) -->
+
+<!-- Variant: Elevated -->
+<div class="flex flex-wrap items-center gap-6">
+      <!-- COMPONENT: card-elevated -->
+      <article
+        data-component-id="card-elevated"
+        data-component-type="card"
+        data-component-variant="elevated"
+        class="w-full max-w-sm bg-surface border border-outline rounded-lg overflow-hidden shadow-[0_10px_30px_rgba(15,61,62,0.08)]"
+      >
+        <div class="aspect-[16/10] bg-primary-container w-full overflow-hidden">
+          <div class="w-full h-full flex items-center justify-center text-primary">
+            <span class="material-symbols-outlined text-[40px]">restaurant</span>
+          </div>
+        </div>
+        <div class="p-lg flex flex-col gap-sm">
+          <header class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-primary">Kuliner</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Jelajah Kuliner Nusantara</h3>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Kawasan Kuliner Kota Nusantara • 1 Hari</p>
+        </div>
+      </article>
+    </div>
+
+<!-- Variant: Action -->
+<div class="flex flex-wrap items-center gap-6">
+      <!-- COMPONENT: card-action -->
+      <article
+        data-component-id="card-action"
+        data-component-type="card"
+        data-component-variant="action"
+        class="w-full max-w-sm bg-surface border border-outline rounded-lg p-lg flex flex-col gap-md shadow-[0_10px_30px_rgba(15,61,62,0.08)]"
+      >
+        <header class="flex flex-col gap-xs">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Menelusuri Warisan Budaya Kota Tua</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">2 Hari 1 Malam • Kuota 24 peserta</p>
+        </header>
+        <div>
+          <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary tabular-nums">Rp 1.250.000</p>
+        </div>
+        <footer class="pt-sm border-t border-outline flex items-center justify-between">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Per peserta</span>
+          <button type="button" class="inline-flex items-center justify-center px-md py-sm min-h-[44px] rounded bg-primary text-on-primary hover:bg-primary-hover transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Lihat Detail</span>
+          </button>
+        </footer>
+      </article>
+    </div>
+
+<!-- Variant: Interactive -->
+<div class="flex flex-wrap items-center gap-6">
+      <!-- COMPONENT: card-interactive -->
+      <a
+        href="#detail"
+        data-component-id="card-interactive"
+        data-component-type="card"
+        data-component-variant="interactive"
+        class="block w-full max-w-sm bg-surface border border-outline rounded-lg p-lg hover:border-primary transition-colors duration-state-change shadow-[0_10px_30px_rgba(15,61,62,0.08)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+      >
+        <header class="flex flex-col gap-xs mb-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">D4 • Akreditasi Unggul</span>
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Manajemen Perhotelan</h3>
+        </header>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+          Mempersiapkan manajer operasional perhotelan berstandar internasional melalui praktik langsung di Edotel Nusantara.
+        </p>
+      </a>
+
+      <!-- COMPONENT: card-interactive-2 -->
+      <div
+        role="button"
+        tabindex="0"
+        data-component-id="card-interactive-2"
+        data-component-type="card"
+        data-component-variant="interactive"
+        class="w-full max-w-sm bg-surface border border-outline rounded-lg p-lg hover:border-primary transition-colors duration-state-change shadow-[0_10px_30px_rgba(15,61,62,0.08)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent cursor-pointer"
+      >
+        <header class="flex flex-col gap-xs mb-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Unggah Foto Galeri</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Tambahkan dokumentasi kegiatan wisata edukasi terbaru.</p>
+        </header>
+      </div>
+    </div>

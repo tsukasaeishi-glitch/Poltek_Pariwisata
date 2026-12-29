@@ -1,0 +1,56 @@
+<!-- Component: Overlay Nav (Navigation) -->
+
+<!-- Variant: Toast &amp; Breadcrumb -->
+<div class="flex flex-col gap-6">
+      <!-- COMPONENT: toast-success -->
+      <div data-component-id="toast-success" data-component-type="toast" data-component-variant="success" role="status" class="max-w-md bg-surface border border-success rounded-lg p-md shadow-[0_10px_30px_rgba(15,61,62,0.08)] flex items-start gap-sm">
+        <span class="material-symbols-outlined text-success text-[22px] shrink-0" aria-hidden="true">check_circle</span>
+        <div class="flex-1 min-w-0">
+          <p class="font-label text-label-lg text-on-surface">Paket berhasil disimpan</p>
+          <p class="font-body text-body-md text-on-surface-variant">Perubahan pada katalog wisata edukasi telah diperbarui.</p>
+        </div>
+        <button type="button" aria-label="Tutup notifikasi" class="w-8 h-8 rounded text-on-surface-variant hover:text-on-surface flex items-center justify-center">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <!-- COMPONENT: breadcrumb-standard -->
+      <nav data-component-id="breadcrumb-standard" data-component-type="breadcrumb" data-component-variant="default" aria-label="Breadcrumb" class="flex flex-wrap items-center gap-xs font-label text-label-sm text-on-surface-variant">
+        <a href="#beranda" class="hover:text-primary">Beranda</a>
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span>
+        <a href="#berita" class="hover:text-primary">Berita &amp; Pengumuman</a>
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span>
+        <span class="text-on-surface">Akreditasi Unggul D4 Perhotelan</span>
+      </nav>
+    </div>
+
+<!-- Variant: Pagination &amp; Modal -->
+<div class="flex flex-col gap-8">
+      <!-- COMPONENT: pagination-standard -->
+      <nav data-component-id="pagination-standard" data-component-type="pagination" data-component-variant="default" aria-label="Paginasi" class="flex items-center gap-xs">
+        <button type="button" aria-label="Halaman sebelumnya" class="min-w-[44px] h-[44px] px-sm rounded bg-surface border border-outline text-on-surface hover:border-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_left</span>
+        </button>
+        <button type="button" aria-current="page" class="min-w-[44px] h-[44px] px-sm rounded bg-primary text-on-primary font-label text-label-lg tabular-nums">1</button>
+        <button type="button" class="min-w-[44px] h-[44px] px-sm rounded bg-surface border border-outline text-on-surface hover:border-primary font-label text-label-lg tabular-nums">2</button>
+        <button type="button" class="min-w-[44px] h-[44px] px-sm rounded bg-surface border border-outline text-on-surface hover:border-primary font-label text-label-lg tabular-nums">3</button>
+        <button type="button" aria-label="Halaman berikutnya" class="min-w-[44px] h-[44px] px-sm rounded bg-surface border border-outline text-on-surface hover:border-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+        </button>
+      </nav>
+
+      <!-- COMPONENT: modal-delete -->
+      <div data-component-id="modal-delete" data-component-type="modal" data-component-variant="destructive" role="dialog" aria-modal="true" class="max-w-md bg-surface border border-outline rounded-lg p-lg shadow-[0_10px_30px_rgba(15,61,62,0.16)] flex flex-col gap-md">
+        <div class="flex items-start gap-sm">
+          <span class="material-symbols-outlined text-error text-[24px] shrink-0" aria-hidden="true">warning</span>
+          <div>
+            <h3 class="font-title text-title-md text-on-surface">Hapus Paket Wisata Edukasi?</h3>
+            <p class="font-body text-body-md text-on-surface-variant mt-xs">Tindakan ini tidak dapat dibatalkan. Data paket akan dihapus permanen dari portal.</p>
+          </div>
+        </div>
+        <div class="flex items-center justify-end gap-sm pt-sm border-t border-outline">
+          <button type="button" class="min-h-[44px] px-lg rounded border border-outline-strong text-on-surface font-label text-label-lg">Batal</button>
+          <button type="button" class="min-h-[44px] px-lg rounded bg-error text-on-error font-label text-label-lg">Hapus</button>
+        </div>
+      </div>
+    </div>
