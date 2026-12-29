@@ -1,0 +1,33 @@
+DAFTAR PUSTAKA & DEPENDENSI PROYEK (Libraries.txt)
+Proyek   : Portal Resmi Politeknik Pariwisata Nusantara (Project No. 15)
+Mahasiswa: Muhammad Samsul Arifin (C030325149) — Kelas TI-3E
+
+1. Backend (PHP / Composer — composer.json)
+- php: ^8.3
+- laravel/framework: ^13.0 (MVC, Blade, Eloquent ORM, Form Request, Policy, RateLimiter, Storage)
+- laravel/tinker: ^3.0
+- league/flysystem-aws-s3-v3: ^3.0 (Driver S3 untuk integrasi Supabase Storage)
+
+2. Pengujian & Kualitas Kode (Composer Dev)
+- phpunit/phpunit: ^12.5.12 (Feature & Unit Testing)
+- fakerphp/faker: ^1.23 (Model Factory Data Uji)
+- laravel/pint: ^1.27 (Standar Format Kode PHP)
+- laravel/pail: ^1.2.5
+- mockery/mockery: ^1.6
+- nunomaduro/collision: ^8.6
+
+3. Frontend & Bundler (Node.js / NPM — package.json, Tanpa CDN)
+- vite: ^7.0.7
+- laravel-vite-plugin: ^2.0.0
+- tailwindcss: ^4.0.0
+- @tailwindcss/vite: ^4.0.0
+- alpinejs: ^3.x (Interaktivitas Hero Slider, Mobile Drawer, Filter Bottom Sheet, Lightbox Galeri, Repeatable Itinerary, Modal Hapus)
+- @fontsource/playfair-display: ^5.x (Font Serif Judul Self-Hosted via Vite)
+- @fontsource/plus-jakarta-sans: ^5.x (Font Sans-Serif Isi Self-Hosted via Vite)
+- concurrently: ^9.0.1
+
+4. Infrastruktur & Alat Bantu Pengembangan
+- Basis Data: SQLite (Pengujian Otomatis), MySQL 8.4 (Pengembangan Lokal), PostgreSQL 15+ di Supabase (Produksi via Session Pooler)
+- Object Storage: Laravel Storage (disk `public` lokal & disk `s3` Supabase Storage)
+- Deployment Serverless: Vercel (`vercel-php@0.8.0` melalui `api/index.php` & `vercel.json`)
+- Desain & AI Coding Tools: Google Stitch (UI Design + MCP Export), Antigravity IDE, OpenCode CLI v2.6.7
