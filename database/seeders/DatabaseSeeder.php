@@ -70,7 +70,7 @@ class DatabaseSeeder extends Seeder
             [
                 'title' => 'Mendidik Profesional Pariwisata & Perhotelan Berstandar Dunia',
                 'subtitle' => 'Perpaduan ketelitian akademik vokasi, fasilitas praktik Edotel berstandar industri, dan program wisata edukasi autentik di seluruh Nusantara.',
-                'image' => 'images/demo/hero-campus.svg',
+                'image' => 'images/demo/hero-campus.jpg',
                 'cta_text' => 'Jelajahi Paket Wisata Edukasi',
                 'cta_url' => '/paket-wisata',
                 'sort_order' => 1,
@@ -79,7 +79,7 @@ class DatabaseSeeder extends Seeder
             [
                 'title' => 'Laboratorium Hidup Perhotelan di Edotel & Dapur Gastronomi Nusantara',
                 'subtitle' => 'Mahasiswa berlatih langsung melayani tamu nyata, merancang sajian kuliner pusaka, dan mengelola destinasi berkelanjutan.',
-                'image' => 'images/demo/hero-edotel.svg',
+                'image' => 'images/demo/hero-edotel.jpg',
                 'cta_text' => 'Lihat Fasilitas Praktik',
                 'cta_url' => '/fasilitas',
                 'sort_order' => 2,
@@ -88,7 +88,7 @@ class DatabaseSeeder extends Seeder
             [
                 'title' => 'Kunjungan Belajar & Paket Wisata Edukasi Terkurasi bagi Sekolah dan Instansi',
                 'subtitle' => 'Program tur edukatif kuliner, warisan budaya, ekowisata pesisir, dan imersi perhotelan yang dipandu langsung sivitas akademika.',
-                'image' => 'images/demo/hero-tour.svg',
+                'image' => 'images/demo/hero-tour.jpg',
                 'cta_text' => 'Buka Galeri Wisata',
                 'cta_url' => '/galeri-wisata',
                 'sort_order' => 3,
@@ -112,7 +112,7 @@ class DatabaseSeeder extends Seeder
                 'title' => 'Membangun Insan Pariwisata yang Unggul dalam Kompetensi dan Keramahan',
                 'subtitle' => 'Dr. Hendra Wijaya, M.Par. — Direktur Politeknik Pariwisata Nusantara',
                 'content' => "Selamat datang di Portal Resmi Politeknik Pariwisata Nusantara. Sebagai perguruan tinggi vokasi di bidang pariwisata, perhotelan, dan seni kuliner, kami berkomitmen menghadirkan pendidikan berbasis praktik nyata yang selaras dengan kebutuhan industri hospitality global tanpa meninggalkan akar budaya Nusantara.\n\nDi kampus ini, mahasiswa tidak hanya mempelajari teori manajemen dan tata boga di ruang kelas, tetapi juga melayani tamu nyata di Edotel Nusantara, mengelola dapur produksi berstandar industri, serta memandu perjalanan wisata edukasi lintas budaya bagi pelajar dan masyarakat umum.\n\nMelalui portal terpadu ini, kami mengundang calon mahasiswa, sekolah mitra, pelaku industri, serta wisatawan edukasi untuk mengenal lebih dekat program studi, fasilitas laboratorium praktik, serta katalog Paket Wisata Edukasi unggulan yang kami selenggarakan sepanjang tahun.",
-                'image' => 'images/demo/director-portrait.svg',
+                'image' => 'images/demo/director-portrait.jpg',
             ]
         );
 
@@ -122,7 +122,7 @@ class DatabaseSeeder extends Seeder
                 'title' => 'Sejarah Singkat, Visi, dan Misi Politeknik Pariwisata Nusantara',
                 'subtitle' => 'Dedikasi Vokasi Pariwisata untuk Kemajuan Destinasi Berkelanjutan Indonesia',
                 'content' => "SEJARAH SINGKAT\nPoliteknik Pariwisata Nusantara didirikan sebagai pusat keunggulan pendidikan tinggi vokasi kepariwisataan yang mengintegrasikan pengajaran akademik, hotel praktik (Edotel Nusantara), laboratorium seni kuliner, serta unit layanan Paket Wisata Edukasi. Sejak awal berdiri, Poltekpar Nusantara telah meluluskan ribuan profesional perhotelan, chef, perancang perjalanan, dan pengelola destinasi wisata di tingkat nasional maupun internasional.\n\nVISI\nMenjadi perguruan tinggi vokasi pariwisata dan perhotelan berkelas dunia yang unggul, berkarakter budaya Nusantara, dan berorientasi pada pariwisata berkelanjutan pada tahun 2035.\n\nMISI\n1. Menyelenggarakan pendidikan vokasi terapan bidang perhotelan, seni kuliner, perjalanan, dan destinasi pariwisata berstandar kompetensi internasional.\n2. Mengembangkan riset terapan serta inovasi produk wisata edukasi berbasis kearifan lokal dan kelestarian lingkungan.\n3. Melaksanakan pengabdian kepada masyarakat melalui pendampingan desa wisata, pelatihan UMKM kuliner, dan layanan wisata edukasi bagi sekolah serta instansi.\n4. Memperkuat kemitraan strategis dengan jaringan hotel berbintang, asosiasi profesi pariwisata, dan lembaga pendidikan global.",
-                'image' => 'images/demo/hero-campus.svg',
+                'image' => 'images/demo/hero-campus.jpg',
             ]
         );
     }
@@ -138,7 +138,7 @@ class DatabaseSeeder extends Seeder
                 'summary' => 'Mempersiapkan pemimpin operasional dan manajerial hotel berbintang melalui praktik intensif di Edotel Nusantara.',
                 'description' => 'Program Studi Sarjana Terapan (D4) Manajemen Perhotelan menggabungkan penguasaan operasional divisi kamar, tata hidang, manajemen pendapatan hotel (revenue management), serta kepemimpinan layanan tamu berstandar internasional.',
                 'career_prospects' => ['Hotel Operations Manager', 'Front Office Manager', 'Food & Beverage Director', 'Revenue & Guest Experience Specialist'],
-                'image' => 'images/demo/prodi-hotel.svg',
+                'image' => 'images/demo/prodi-hotel.jpg',
             ],
             [
                 'name' => 'Perhotelan',
@@ -148,7 +148,7 @@ class DatabaseSeeder extends Seeder
                 'summary' => 'Pendidikan vokasi taktis yang berfokus pada keterampilan Front Office, Housekeeping, dan Food & Beverage Service.',
                 'description' => 'Program Diploma Tiga (D3) Perhotelan dirancang dengan porsi praktik laboratorium 70% untuk mencetak tenaga ahli madya siap kerja di jaringan hotel dan resor nasional maupun kapal pesiar.',
                 'career_prospects' => ['Front Office Supervisor', 'Executive Housekeeper Assistant', 'Restaurant & Banquet Supervisor', 'Cruise Line Hospitality Crew'],
-                'image' => 'images/demo/facility-edotel.svg',
+                'image' => 'images/demo/facility-edotel.jpg',
             ],
             [
                 'name' => 'Seni Kuliner',
@@ -158,7 +158,7 @@ class DatabaseSeeder extends Seeder
                 'summary' => 'Eksplorasi gastronomi Nusantara, teknik memasak kontinental, patiseri modern, serta manajemen dapur komersial.',
                 'description' => 'Mahasiswa D3 Seni Kuliner berlatih di dapur pengajaran individual, laboratorium bakery & pastry, serta studio inovasi pangan untuk menguasai teknik pengolahan bahan lokal menjadi sajian berkelas dunia.',
                 'career_prospects' => ['Sous Chef', 'Pastry & Bakery Chef', 'Culinary R&D Specialist', 'Food Entrepreneur'],
-                'image' => 'images/demo/tour-kuliner.svg',
+                'image' => 'images/demo/tour-kuliner.jpg',
             ],
             [
                 'name' => 'Manajemen Destinasi Pariwisata',
@@ -168,7 +168,7 @@ class DatabaseSeeder extends Seeder
                 'summary' => 'Perencanaan kawasan wisata berkelanjutan, kurasi ekowisata, pelestarian warisan budaya, dan tata kelola destinasi.',
                 'description' => 'Program Sarjana Terapan ini membekali mahasiswa dengan keahlian pemetaan potensi daerah, manajemen pengunjung, pengembangan desa wisata hijau, dan perancangan program wisata edukasi.',
                 'career_prospects' => ['Destination Management Specialist', 'Eco-Tourism Planner', 'Heritage Interpretation Officer', 'Regional Tourism Analyst'],
-                'image' => 'images/demo/tour-ekowisata.svg',
+                'image' => 'images/demo/tour-ekowisata.jpg',
             ],
             [
                 'name' => 'Usaha Perjalanan Wisata',
@@ -178,7 +178,7 @@ class DatabaseSeeder extends Seeder
                 'summary' => 'Perancangan paket tur kreatif, manajemen MICE, reservasi penerbangan digital, dan pemanduan wisata profesional.',
                 'description' => 'Mahasiswa mempelajari penghitungan biaya tur (tour costing), manajemen perjalanan insentif dan konferensi (MICE), serta teknik pemanduan wisata edukasi multi-destinasi.',
                 'career_prospects' => ['Tour Planner & Costing Analyst', 'Certified Tour Leader', 'MICE Event Coordinator', 'Travel Consultant'],
-                'image' => 'images/demo/tour-budaya.svg',
+                'image' => 'images/demo/tour-budaya.jpg',
             ],
         ];
 
@@ -199,7 +199,7 @@ class DatabaseSeeder extends Seeder
                 'location' => 'Gedung Sayap Barat Kampus Utama',
                 'capacity' => 42,
                 'description' => 'Hotel praktik berstandar bintang empat dengan 42 kamar tamu, lobi resepsionis, restoran fine-dining, dan ruang pertemuan MICE yang dioperasikan oleh mahasiswa di bawah supervisi instruktur industri.',
-                'image' => 'images/demo/facility-edotel.svg',
+                'image' => 'images/demo/facility-edotel.jpg',
             ],
             [
                 'name' => 'Lab Kuliner Nusantara',
@@ -207,7 +207,7 @@ class DatabaseSeeder extends Seeder
                 'location' => 'Gedung Gastronomi Lantai 1–2',
                 'capacity' => 36,
                 'description' => 'Dapur pengajaran berstandar hotel internasional dengan 36 stasiun kerja stainless steel individual, oven kombi modern, studio patiseri, dan ruang uji sensori kuliner.',
-                'image' => 'images/demo/facility-kuliner.svg',
+                'image' => 'images/demo/facility-kuliner.jpg',
             ],
             [
                 'name' => 'Lab Housekeeping & Laundry Komersial',
@@ -215,7 +215,7 @@ class DatabaseSeeder extends Seeder
                 'location' => 'Gedung Praktik Perhotelan Lantai 2',
                 'capacity' => 30,
                 'description' => 'Simulasi kamar suite, deluxe, dan fasilitas binatu hotel berskala industri untuk pelatihan tata graha serta perawatan linen.',
-                'image' => 'images/demo/prodi-hotel.svg',
+                'image' => 'images/demo/prodi-hotel.jpg',
             ],
             [
                 'name' => 'Lab Front Office & Sistem Reservasi',
@@ -223,7 +223,7 @@ class DatabaseSeeder extends Seeder
                 'location' => 'Gedung Praktik Perhotelan Lantai 1',
                 'capacity' => 32,
                 'description' => 'Konter resepsionis, concierge, dan komputer Property Management System (PMS) terkini untuk simulasi check-in, audit malam, dan layanan tamu.',
-                'image' => 'images/demo/hero-edotel.svg',
+                'image' => 'images/demo/hero-edotel.jpg',
             ],
             [
                 'name' => 'Lab Simulasi Biro Perjalanan & MICE',
@@ -231,7 +231,7 @@ class DatabaseSeeder extends Seeder
                 'location' => 'Gedung Destinasi & Perjalanan Lantai 1',
                 'capacity' => 35,
                 'description' => 'Studio perancangan itinerary paket wisata edukasi, sistem reservasi perjalanan global, dan ruang simulasi konferensi MICE.',
-                'image' => 'images/demo/tour-budaya.svg',
+                'image' => 'images/demo/tour-budaya.jpg',
             ],
         ];
 
@@ -264,7 +264,7 @@ class DatabaseSeeder extends Seeder
                     ['day' => 1, 'title' => 'Jelajah Sentra Kuliner & Evaluasi Sensori', 'description' => 'Kunjungan terpandu ke kawasan kuliner tradisional, santap siang kurasi, dan penyerahan sertifikat edukasi.'],
                 ],
                 'facilities_included' => ['Tiket masuk & bahan praktik kuliner', 'Pemandu edukasi & chef instruktur', 'Modul resep gastronomi', 'Makan siang khas Nusantara', 'Apron eksklusif & sertifikat resmi'],
-                'cover_image' => 'images/demo/tour-kuliner.svg',
+                'cover_image' => 'images/demo/tour-kuliner.jpg',
                 'is_featured' => true,
                 'is_published' => true,
             ],
@@ -283,7 +283,7 @@ class DatabaseSeeder extends Seeder
                     ['day' => 2, 'title' => 'Lokakarya Kriya Batik & Kurasi Souvenir Wisata', 'description' => 'Praktik membatik motif pesisir bersama pengrajin mitra, refleksi pembelajaran destinasi budaya, dan penutupan.'],
                 ],
                 'facilities_included' => ['Menginap 1 malam di Edotel Nusantara', 'Transportasi bus pariwisata kampus', 'Pemandu wisata edukasi tersertifikasi', 'Sesi Table Manner & 4x makan', 'Modul heritage & sertifikat resmi'],
-                'cover_image' => 'images/demo/tour-budaya.svg',
+                'cover_image' => 'images/demo/tour-budaya.jpg',
                 'is_featured' => true,
                 'is_published' => true,
             ],
@@ -302,7 +302,7 @@ class DatabaseSeeder extends Seeder
                     ['day' => 2, 'title' => 'Inovasi Olahan Pesisir & Diskusi Green Tourism', 'description' => 'Praktik pengolahan sirup buah mangrove bersama UMKM desa wisata dan presentasi rencana aksi wisata hijau.'],
                 ],
                 'facilities_included' => ['Akomodasi homestay desa wisata terstandar', 'Bibit mangrove & perlengkapan lapangan', 'Fasilitator ekowisata Poltekpar', 'Konsumsi penuh & air isi ulang ramah lingkungan', 'Modul ekowisata & sertifikat'],
-                'cover_image' => 'images/demo/tour-ekowisata.svg',
+                'cover_image' => 'images/demo/tour-ekowisata.jpg',
                 'is_featured' => true,
                 'is_published' => true,
             ],
@@ -322,7 +322,7 @@ class DatabaseSeeder extends Seeder
                     ['day' => 3, 'title' => 'Uji Keterampilan Mini & Wisuda Peserta Immersion', 'description' => 'Evaluasi praktik pelayanan terpadu, umpan balik instruktur industri, dan penyerahan sertifikat kompetensi kunjungan.'],
                 ],
                 'facilities_included' => ['Menginap 2 malam di kamar Deluxe Edotel', 'Seragam praktik pinjaman & name tag', 'Instruktur praktisi perhotelan', 'Makan 3x sehari & coffee break', 'Modul SOP perhotelan & sertifikat'],
-                'cover_image' => 'images/demo/tour-perhotelan.svg',
+                'cover_image' => 'images/demo/tour-perhotelan.jpg',
                 'is_featured' => false,
                 'is_published' => true,
             ],
@@ -340,7 +340,7 @@ class DatabaseSeeder extends Seeder
                     ['day' => 1, 'title' => 'Cupping Kopi Nusantara, Manual Brew, & Pairing Pastry', 'description' => 'Sesi pengenalan profil sangrai kopi Indonesia, praktik kalibrasi espresso & latte art, serta dekorasi artisan pastry.'],
                 ],
                 'facilities_included' => ['Biji kopi & bahan patiseri premium', 'Peralatan barista profesional', 'Makan siang & kudapan pendamping', 'Sertifikat kepesertaan resmi'],
-                'cover_image' => 'images/demo/facility-kuliner.svg',
+                'cover_image' => 'images/demo/facility-kuliner.jpg',
                 'is_featured' => false,
                 'is_published' => true,
             ],
@@ -367,42 +367,42 @@ class DatabaseSeeder extends Seeder
                 'tour_package_id' => $packages['jelajah-kuliner-nusantara']->id ?? null,
                 'title' => 'Praktik Food Plating Gastronomi Rempah',
                 'caption' => 'Peserta SMA mitra mempraktikkan penataan hidangan tradisional modern didampingi chef instruktur Seni Kuliner.',
-                'image_path' => 'images/demo/gallery-1.svg',
+                'image_path' => 'images/demo/gallery-1.jpg',
                 'is_published' => true,
             ],
             [
                 'tour_package_id' => $packages['menelusuri-warisan-budaya-kota-tua']->id ?? null,
                 'title' => 'Interpretasi Arsitektur Kawasan Kota Tua',
                 'caption' => 'Mahasiswa Usaha Perjalanan Wisata memandu sesi sejarah bangunan cagar budaya kepada rombongan kunjungan edukasi.',
-                'image_path' => 'images/demo/gallery-2.svg',
+                'image_path' => 'images/demo/gallery-2.jpg',
                 'is_published' => true,
             ],
             [
                 'tour_package_id' => $packages['eksplorasi-ekowisata-mangrove-pesisir']->id ?? null,
                 'title' => 'Aksi Penanaman Bibit Bakau Pesisir',
                 'caption' => 'Kegiatan konservasi dan pengamatan ekosistem mangrove bersama dosen Manajemen Destinasi Pariwisata.',
-                'image_path' => 'images/demo/gallery-3.svg',
+                'image_path' => 'images/demo/gallery-3.jpg',
                 'is_published' => true,
             ],
             [
                 'tour_package_id' => $packages['hotel-immersion-front-office-housekeeping-edotel']->id ?? null,
                 'title' => 'Simulasi Layanan Resepsionis di Lobi Edotel',
                 'caption' => 'Peserta Hotel Immersion berlatih prosedur penyambutan tamu dan sistem reservasi perhotelan.',
-                'image_path' => 'images/demo/gallery-4.svg',
+                'image_path' => 'images/demo/gallery-4.jpg',
                 'is_published' => true,
             ],
             [
                 'tour_package_id' => $packages['kelas-sehari-barista-kopi-nusantara-artisan-pastry']->id ?? null,
                 'title' => 'Sesi Cupping & Latte Art Kopi Nusantara',
                 'caption' => 'Eksplorasi aroma biji kopi pilihan Indonesia di Studio Beverage Poltekpar Nusantara.',
-                'image_path' => 'images/demo/gallery-5.svg',
+                'image_path' => 'images/demo/gallery-5.jpg',
                 'is_published' => true,
             ],
             [
                 'tour_package_id' => null,
                 'title' => 'Suasana Jamuan Table Manner di Restoran Edotel',
                 'caption' => 'Dokumentasi umum pelayanan jamuan resmi karya kolaborasi mahasiswa Perhotelan dan Seni Kuliner.',
-                'image_path' => 'images/demo/gallery-6.svg',
+                'image_path' => 'images/demo/gallery-6.jpg',
                 'is_published' => true,
             ],
         ];
@@ -425,7 +425,7 @@ class DatabaseSeeder extends Seeder
                 'slug' => 'poltekpar-nusantara-raih-akreditasi-unggul-d4-manajemen-perhotelan',
                 'excerpt' => 'Capaian akreditasi tertinggi ini menegaskan mutu kurikulum berbasis industri, fasilitas Edotel, serta keterserapan lulusan di jaringan perhotelan global.',
                 'content' => "Politeknik Pariwisata Nusantara kembali mencatatkan tonggak mutu akademik dengan diraihnya predikat Akreditasi Unggul bagi Program Studi Sarjana Terapan (D4) Manajemen Perhotelan.\n\nPenilaian lapangan menyoroti integrasi pembelajaran nyata di Edotel Nusantara, kualifikasi dosen berlatar praktisi internasional, serta program magang terstruktur pada jaringan hotel bintang lima di dalam dan luar negeri.\n\nDirektur Poltekpar Nusantara menyampaikan apresiasi kepada seluruh sivitas akademika dan mitra industri yang terus bersinergi menjaga standar pendidikan vokasi kepariwisataan Indonesia.",
-                'thumbnail' => 'images/demo/news-1.svg',
+                'thumbnail' => 'images/demo/news-1.jpg',
                 'is_published' => true,
                 'published_at' => now()->subDays(2),
                 'author_id' => $admin->id,
@@ -437,7 +437,7 @@ class DatabaseSeeder extends Seeder
                 'slug' => 'kerja-sama-strategis-hotel-bintang-lima-magang-lulusan',
                 'excerpt' => 'Sebanyak 14 grup perhotelan nasional dan internasional menandatangani nota kesepahaman penempatan magang industri semester genap.',
                 'content' => "Politeknik Pariwisata Nusantara memperluas jejaring industri melalui penandatanganan kerja sama strategis bersama 14 grup perhotelan berbintang dan operator resor terkemuka.\n\nMelalui kemitraan ini, mahasiswa tingkat akhir memperoleh akses penempatan on-the-job training selama enam bulan disertai jalur rekrutmen manajemen trainee langsung setelah kelulusan.",
-                'thumbnail' => 'images/demo/news-2.svg',
+                'thumbnail' => 'images/demo/news-2.jpg',
                 'is_published' => true,
                 'published_at' => now()->subDays(5),
                 'author_id' => $admin->id,
@@ -449,7 +449,7 @@ class DatabaseSeeder extends Seeder
                 'slug' => 'mahasiswa-seni-kuliner-juara-nasional-food-plating',
                 'excerpt' => 'Kreasi hidangan berbahan ikan pesisir dan rempah hutan Kalimantan berhasil memukau dewan juri chef profesional.',
                 'content' => "Tim mahasiswa Program Studi D3 Seni Kuliner Politeknik Pariwisata Nusantara berhasil menyabet medali emas kategori Nusantara Modern Food Plating pada ajang kompetisi kuliner vokasi tingkat nasional.\n\nHidangan yang diangkat memadukan teknik sous-vide modern dengan saus rempah tradisional serta penyajian artistik ramah lingkungan.",
-                'thumbnail' => 'images/demo/news-3.svg',
+                'thumbnail' => 'images/demo/news-3.jpg',
                 'is_published' => true,
                 'published_at' => now()->subDays(8),
                 'author_id' => $admin->id,

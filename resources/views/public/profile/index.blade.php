@@ -18,8 +18,10 @@
             {{-- Sambutan Direktur --}}
             <div class="bg-surface border border-outline rounded-2xl p-6 sm:p-10 shadow-[0_10px_30px_rgba(15,61,62,0.06)] grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                 @if ($sambutan?->image_url)
-                    <div class="lg:col-span-4 rounded-2xl overflow-hidden border border-accent/40 aspect-square bg-primary-container">
-                        <img src="{{ $sambutan->image_url }}" alt="{{ $sambutan->title }}" class="w-full h-full object-cover">
+                    <div class="lg:col-span-4 p-3 bg-background rounded-2xl border border-outline shadow-sm">
+                        <div class="rounded-xl overflow-hidden aspect-[3/4] bg-primary-container">
+                            <img src="{{ $sambutan->image_url }}" alt="{{ $sambutan->title }}" class="w-full h-full object-cover object-top">
+                        </div>
                     </div>
                 @endif
                 <div class="{{ $sambutan?->image_url ? 'lg:col-span-8' : 'lg:col-span-12' }}">

@@ -76,7 +76,15 @@ class ImageStorageService
         }
 
         if (Str::startsWith($path, ['images/', '/images/'])) {
-            return asset(ltrim($path, '/'));
+            $clean = ltrim($path, '/');
+            if (Str::endsWith($clean, '.svg')) {
+                $jpgCandidate = substr($clean, 0, -4).'.jpg';
+                if (is_file(public_path($jpgCandidate))) {
+                    return asset($jpgCandidate);
+                }
+            }
+
+            return asset($clean);
         }
 
         return Storage::disk($this->diskName())->url($path);

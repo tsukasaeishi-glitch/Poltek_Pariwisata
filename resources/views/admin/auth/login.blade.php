@@ -9,7 +9,9 @@
 <body class="min-h-screen bg-background text-on-background font-sans antialiased">
     <div class="min-h-screen grid grid-cols-1 lg:grid-cols-12">
         {{-- Left Brand Panel --}}
-        <section class="lg:col-span-7 bg-primary text-on-primary relative overflow-hidden p-8 sm:p-12 lg:p-16 flex flex-col justify-between">
+        <section class="lg:col-span-7 bg-primary-dark text-on-primary relative overflow-hidden p-8 sm:p-12 lg:p-16 flex flex-col justify-between">
+            <img src="{{ asset('images/demo/hero-edotel.jpg') }}" alt="Edotel Politeknik Pariwisata Nusantara" class="absolute inset-0 w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-br from-primary-dark/95 via-primary-dark/85 to-primary/70"></div>
             <div class="relative z-10 flex items-center gap-3">
                 <span class="w-11 h-11 rounded-full bg-primary-dark border-2 border-accent text-on-primary flex items-center justify-center font-serif font-bold text-base">PN</span>
                 <div>
