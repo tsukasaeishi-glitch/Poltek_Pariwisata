@@ -12,6 +12,8 @@
 /.vercel
 /design
 /docs/screenshots
+/docs/*.docx
+/docs/*.pdf
 /public/hot
 /storage/logs/*
 /storage/framework/cache/*
