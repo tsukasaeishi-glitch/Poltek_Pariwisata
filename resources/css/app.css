@@ -1,0 +1,86 @@
+@import "@fontsource/playfair-display/600.css";
+@import "@fontsource/playfair-display/700.css";
+@import "@fontsource/plus-jakarta-sans/400.css";
+@import "@fontsource/plus-jakarta-sans/500.css";
+@import "@fontsource/plus-jakarta-sans/600.css";
+@import "@fontsource/plus-jakarta-sans/700.css";
+@import "tailwindcss";
+
+@source "../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php";
+@source "../../storage/framework/views/*.php";
+@source "../**/*.blade.php";
+@source "../**/*.js";
+
+@theme {
+    --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+    --font-display: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+    --font-headline: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+
+    --color-primary: #0F3D3E;
+    --color-on-primary: #FFFFFF;
+    --color-primary-dark: #0A2B2C;
+    --color-primary-hover: #1C5A5B;
+    --color-primary-container: #E6F0EF;
+    --color-on-primary-container: #0F3D3E;
+
+    --color-accent: #D4A017;
+    --color-on-accent: #172121;
+    --color-accent-hover: #A67C0F;
+    --color-accent-container: #F3E3B5;
+    --color-on-accent-container: #172121;
+
+    --color-background: #F8F5EF;
+    --color-on-background: #172121;
+    --color-surface: #FFFFFF;
+    --color-on-surface: #172121;
+    --color-surface-subtle: #F3EFE6;
+    --color-on-surface-variant: #5B6B6A;
+    --color-outline: #E4DFD3;
+    --color-outline-strong: #C7C0B0;
+
+    --color-success: #2E7D5B;
+    --color-on-success: #FFFFFF;
+    --color-success-container: #E3F2EB;
+    --color-on-success-container: #1D523B;
+
+    --color-warning: #A26B1C;
+    --color-warning-container: #FEF3C7;
+    --color-on-warning-container: #784E10;
+
+    --color-error: #B42318;
+    --color-on-error: #FFFFFF;
+    --color-error-container: #FEE4E2;
+    --color-on-error-container: #7A160E;
+
+    --color-info: #2563EB;
+    --color-on-info: #FFFFFF;
+    --color-info-container: #EFF6FF;
+    --color-on-info-container: #1E40AF;
+
+    --shadow-card: 0 10px 30px rgba(15, 61, 62, 0.08);
+    --shadow-modal: 0 10px 30px rgba(15, 61, 62, 0.16);
+}
+
+[x-cloak] {
+    display: none !important;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+        background-color: var(--color-background);
+        color: var(--color-on-background);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        html {
+            scroll-behavior: auto;
+        }
+        *, *::before, *::after {
+            animation-duration: 0.01ms !important;
+            transition-duration: 0.01ms !important;
+        }
+    }
+}

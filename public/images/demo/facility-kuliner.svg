@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Lab Kuliner Nusantara">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2C1E14"/>
+      <stop offset="100%" stop-color="#6E4726"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="710" cy="80" r="180" fill="#D4A017" fill-opacity="0.10"/>
+  <circle cx="90" cy="460" r="150" fill="#F8F5EF" fill-opacity="0.06"/>
+  <line x1="48" y1="54" x2="136" y2="54" stroke="#D4A017" stroke-width="3"/>
+  
+        <circle cx="610" cy="230" r="118" fill="none" stroke="#D4A017" stroke-opacity="0.45" stroke-width="3"/>
+        <circle cx="610" cy="230" r="82" fill="#D4A017" fill-opacity="0.16" stroke="#F8F5EF" stroke-opacity="0.5" stroke-width="2"/>
+        <path d="M575 235 Q610 180 645 235 Z" fill="#F8F5EF" fill-opacity="0.82"/>
+        <circle cx="610" cy="200" r="10" fill="#D4A017"/>
+        
+  <text x="48" y="414" fill="#D4A017" font-family="Georgia, serif" font-size="15" font-weight="bold" letter-spacing="2">POLTEKPAR NUSANTARA</text>
+  <text x="48" y="448" fill="#FFFFFF" font-family="Georgia, serif" font-size="26" font-weight="bold">Lab Kuliner Nusantara</text>
+  <text x="48" y="476" fill="#E6F0EF" font-family="sans-serif" font-size="15">36 Stasiun Gastronomi & Studio Patiseri</text>
+</svg>

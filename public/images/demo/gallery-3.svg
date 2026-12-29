@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Konservasi Mangrove Pesisir">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E3B2E"/>
+      <stop offset="100%" stop-color="#2E7D5B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="710" cy="80" r="180" fill="#D4A017" fill-opacity="0.10"/>
+  <circle cx="90" cy="460" r="150" fill="#F8F5EF" fill-opacity="0.06"/>
+  <line x1="48" y1="54" x2="136" y2="54" stroke="#D4A017" stroke-width="3"/>
+  
+        <path d="M470 360 Q560 190 660 360 Z" fill="#D4A017" fill-opacity="0.22" stroke="#D4A017" stroke-width="2.5"/>
+        <path d="M555 360 Q635 220 725 360 Z" fill="#F8F5EF" fill-opacity="0.18" stroke="#F8F5EF" stroke-opacity="0.5" stroke-width="2"/>
+        <path d="M80 395 Q260 365 440 395 T780 395" fill="none" stroke="#D4A017" stroke-opacity="0.6" stroke-width="3"/>
+        
+  <text x="48" y="414" fill="#D4A017" font-family="Georgia, serif" font-size="15" font-weight="bold" letter-spacing="2">POLTEKPAR NUSANTARA</text>
+  <text x="48" y="448" fill="#FFFFFF" font-family="Georgia, serif" font-size="26" font-weight="bold">Konservasi Mangrove Pesisir</text>
+  <text x="48" y="476" fill="#E6F0EF" font-family="sans-serif" font-size="15">Ekowisata Berkelanjutan</text>
+</svg>
