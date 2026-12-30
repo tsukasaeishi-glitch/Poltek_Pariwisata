@@ -9,14 +9,18 @@
  */
 
 $tempPath = rtrim(sys_get_temp_dir(), '/\\');
+$detectedHost = $_SERVER['HTTP_X_FORWARDED_HOST'] ?? $_SERVER['HTTP_HOST'] ?? 'poltek-pariwisata.vercel.app';
+$detectedUrl = 'https://'.trim(explode(',', (string) $detectedHost)[0]);
 
 $deploymentDefaults = [
     'APP_ENV' => 'production',
     'APP_DEBUG' => 'false',
+    'APP_URL' => $detectedUrl,
+    'ASSET_URL' => $detectedUrl,
     'LOG_CHANNEL' => 'stderr',
     'SESSION_DRIVER' => 'cookie',
     'SESSION_SECURE_COOKIE' => 'true',
-    'CACHE_STORE' => 'database',
+    'CACHE_STORE' => 'array',
     'QUEUE_CONNECTION' => 'sync',
     'FILESYSTEM_DISK' => 's3',
     'VIEW_COMPILED_PATH' => $tempPath.'/views',

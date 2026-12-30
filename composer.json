@@ -49,7 +49,7 @@
             "@php artisan test"
         ],
         "vercel": [
-            "npm ci && npm run build"
+            "@php -r \"echo 'Using prebuilt Vite assets in public/build' . PHP_EOL;\""
         ],
         "post-autoload-dump": [
             "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
